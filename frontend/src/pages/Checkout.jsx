@@ -127,7 +127,7 @@ export default function Checkout() {
 
       setTxnId(transactionId);
 
-      const paymentLink = `http://10.106.30.198:5173/payment-success?txnId=${transactionId}`;
+      const paymentLink = `/payment-success?txnId=${transactionId}`;
 
       setQrLink(paymentLink);
 
